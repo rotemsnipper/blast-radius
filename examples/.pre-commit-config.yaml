@@ -1,0 +1,15 @@
+repos:
+  - repo: local
+    hooks:
+      - id: blast-radius-commit
+        name: blast-radius (staged)
+        entry: python hooks/run_relevant_tests.py --mode commit
+        language: system
+        pass_filenames: false
+        stages: [pre-commit]
+      - id: blast-radius-push
+        name: blast-radius (push)
+        entry: python hooks/run_relevant_tests.py --mode push
+        language: system
+        pass_filenames: false
+        stages: [pre-push]

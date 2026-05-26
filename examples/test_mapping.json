@@ -1,0 +1,7 @@
+{
+  "_runner": "pytest",
+  "_src_root": "src/",
+  "_test_root": "tests/",
+  "src/billing/invoice.py": ["tests/billing/test_invoice.py"],
+  "src/utils/helpers.py": []
+}
